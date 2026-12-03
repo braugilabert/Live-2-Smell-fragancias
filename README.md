@@ -13,9 +13,18 @@ Proyecto realizado para **Live 2 Smell**, la marca de un cliente. Incluye la ada
 
 Las imágenes de mujer están numeradas del 01 al 156. INTOCABLE (155) es una fragancia exclusiva; sus notas olfativas están pendientes de confirmar. Las imágenes representan los perfumes de inspiración y sus colores y formas pueden ser aproximados.
 
-## Ver la web
+## Prototipo web
 
-Abre `prototipo-web/dist/index.html` en un navegador. La web distingue las colecciones de **mujer**, **hombre** y **nicho**, permite buscar por nombre o referencia y filtrar por gama. Cada fragancia muestra su ficha y la información olfativa disponible. El catálogo incluye 94 fichas de hombre, 156 de mujer y 57 de nicho. El comparador permite elegir dos fragancias de cualquier colección y consultar sus notas una junto a la otra.
+Abre `prototipo-web/dist/index.html` en un navegador para consultar el prototipo en tu ordenador. Contiene **307 fichas**: 94 de hombre, 156 de mujer y 57 de nicho.
+
+Desde la página puedes:
+
+- Ver toda la colección o seleccionar **Mujer**, **Hombre** o **Nicho**.
+- Buscar por nombre o perfume de inspiración, filtrar por gama y ordenar los resultados.
+- Abrir cada ficha para consultar la información olfativa disponible.
+- Usar el **comparador** para elegir dos fragancias de cualquier colección y ver sus notas lado a lado.
+
+En la sección de nicho se han utilizado algunas equivalencias y distribuciones de notas orientativas. Los casos concretos y las fuentes consultadas están documentados en `nichos/pendientes_nichos.txt`.
 
 Es una demostración: no incluye carrito, pagos, pedidos ni disponibilidad confirmada. Antes de publicarla o utilizarla comercialmente, el cliente debe revisar la información y los permisos de uso de marcas e imágenes.
 
@@ -27,4 +36,6 @@ El script `prototipo-web/generar_catalogo_completo.py` utiliza `catalogo-hombres
 python prototipo-web/generar_catalogo_completo.py
 ```
 
-La web final se encuentra en `prototipo-web/dist/`. La copia `sitio-publicacion/dist/` debe actualizarse cuando se preparen cambios para publicación. Los demás scripts conservados son herramientas de elaboración y algunas versiones antiguas dependen de archivos intermedios que ya no están.
+La web final se encuentra en `prototipo-web/dist/`. La copia `sitio-publicacion/dist/` debe actualizarse cuando se preparen cambios para publicación. Subir los archivos a GitHub no publica automáticamente la página como sitio web. Los demás scripts conservados son herramientas de elaboración y algunas versiones antiguas dependen de archivos intermedios que ya no están.
+
+Los PowerPoints grandes se gestionan con **Git LFS**. Para obtenerlos al clonar el repositorio es necesario tener Git LFS instalado y ejecutar `git lfs pull` si no se descargan automáticamente.
