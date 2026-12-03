@@ -33,5 +33,19 @@ document.querySelectorAll('.tab').forEach(tab=>tab.addEventListener('click',()=>
 search.addEventListener('input',render);sort.addEventListener('change',render);
 document.querySelectorAll('.close,.close-secondary').forEach(b=>b.addEventListener('click',()=>dialog.close()));
 dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});
+const compareOne=document.querySelector('#compare-one');
+const compareTwo=document.querySelector('#compare-two');
+const compareResults=document.querySelector('#compare-results');
+const compareOptions=products.map(p=>`<option value="${escapeHTML(p.key)}">${escapeHTML(p.section)} · ${escapeHTML(p.name)} (Nº ${escapeHTML(p.id)})</option>`).join('');
+[compareOne,compareTwo].forEach(select=>{select.innerHTML='<option value="">Elige una fragancia</option>'+compareOptions;select.addEventListener('change',renderComparison);});
+function renderComparison(){
+  compareResults.innerHTML=[compareOne,compareTwo].map(select=>{
+    const p=products.find(item=>item.key===select.value);
+    if(!p)return '<div class="compare-placeholder">Selecciona una fragancia para ver su ficha.</div>';
+    const notes=p.details.length?p.details.map(text=>`<p>${escapeHTML(text)}</p>`).join(''):'<p>Información olfativa pendiente de completar.</p>';
+    return `<article class="compare-card"><img src="${escapeHTML(p.image)}" alt="Fragancia ${escapeHTML(p.name)}"><p class="compare-label">${escapeHTML(p.section)} · ${escapeHTML(p.range)} · Nº ${escapeHTML(p.id)}</p><h3>${escapeHTML(p.name)}</h3><p>${escapeHTML(p.inspiration)}</p>${notes}</article>`;
+  }).join('');
+}
+renderComparison();
 document.querySelector('#total-count').textContent=products.length;
 render();
