@@ -6,20 +6,21 @@ const counter = document.querySelector('#result-count');
 const empty = document.querySelector('#empty');
 const dialog = document.querySelector('#product-dialog');
 let range = 'Todas';
+let section = 'Todas';
 const norm = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const escapeHTML = s => s.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function render() {
   const query = norm(search.value.trim());
-  let items = products.filter(p => (range === 'Todas' || p.range === range) && norm([p.id,p.name,p.inspiration,...p.details].join(' ')).includes(query));
+  let items = products.filter(p => (section === 'Todas' || p.section === section) && (range === 'Todas' || p.range === range) && norm([p.id,p.name,p.inspiration,...p.details].join(' ')).includes(query));
   if(sort.value === 'nombre') items.sort((a,b) => a.name.localeCompare(b.name,'es'));
   counter.textContent = `${items.length} ${items.length === 1 ? 'fragancia' : 'fragancias'}`;
   empty.hidden = items.length !== 0;
-  grid.innerHTML = items.map(p => `<article class="product"><button class="product-image" type="button" data-id="${p.id}" aria-label="Ver ficha de ${escapeHTML(p.name)}"><img src="${p.image}" alt="Fragancia ${escapeHTML(p.name)}" loading="lazy"><span class="badge">${escapeHTML(p.range)}</span></button><div class="product-info"><span class="product-id">Nº ${p.id}</span><h3>${escapeHTML(p.name)}</h3><p>${escapeHTML(p.inspiration)}</p><button class="detail-button" data-id="${p.id}" type="button">Ver fragancia</button></div></article>`).join('');
+  grid.innerHTML = items.map(p => `<article class="product"><button class="product-image" type="button" data-id="${p.key}" aria-label="Ver ficha de ${escapeHTML(p.name)}"><img src="${p.image}" alt="Fragancia ${escapeHTML(p.name)}" loading="lazy"><span class="badge">${escapeHTML(p.section)} · ${escapeHTML(p.range)}</span></button><div class="product-info"><span class="product-id">${escapeHTML(p.section)} · Nº ${p.id}</span><h3>${escapeHTML(p.name)}</h3><p>${escapeHTML(p.inspiration)}</p><button class="detail-button" data-id="${p.key}" type="button">Ver fragancia</button></div></article>`).join('');
 }
 function openProduct(id){
-  const p=products.find(item => item.id === id); if(!p)return;
+  const p=products.find(item => item.key === id); if(!p)return;
   document.querySelector('#dialog-title').textContent=p.name;
-  document.querySelector('#dialog-range').textContent=`${p.range} · Nº ${p.id}`;
+  document.querySelector('#dialog-range').textContent=`${p.section} · ${p.range} · Nº ${p.id}`;
   document.querySelector('#dialog-inspiration').textContent=p.inspiration;
   const image=document.querySelector('#dialog-image');image.src=p.image;image.alt=`Fragancia ${p.name}`;
   const details=document.querySelector('#dialog-details'); details.replaceChildren();
@@ -27,6 +28,7 @@ function openProduct(id){
   dialog.showModal();
 }
 grid.addEventListener('click',event=>{const button=event.target.closest('[data-id]');if(button)openProduct(button.dataset.id)});
+document.querySelectorAll('.section-tab').forEach(tab=>tab.addEventListener('click',()=>{section=tab.dataset.section;document.querySelectorAll('.section-tab').forEach(t=>{t.classList.toggle('active',t===tab);t.setAttribute('aria-pressed',String(t===tab));});render();}));
 document.querySelectorAll('.tab').forEach(tab=>tab.addEventListener('click',()=>{range=tab.dataset.range;document.querySelectorAll('.tab').forEach(t=>{t.classList.toggle('active',t===tab);t.setAttribute('aria-pressed',String(t===tab));});render();}));
 search.addEventListener('input',render);sort.addEventListener('change',render);
 document.querySelectorAll('.close,.close-secondary').forEach(b=>b.addEventListener('click',()=>dialog.close()));

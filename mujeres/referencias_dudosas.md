@@ -1,0 +1,49 @@
+# Referencias que requieren revisión
+
+Fichas con campos vacíos y coincidencia dudosa o información incompleta en el PDF. Una propuesta similar no confirma que se trate de la misma variante.
+
+- **Nº 60 · página 20 — Inspirado en Tous de Tous**. Entrada más parecida del PDF: Tous de Tous-2002 (coincidencia aproximada 78%). Revisar variante y datos antes de rellenar.
+- **Nº 61 · página 20 — Inspirado en Loveme de Tous**. Entrada más parecida del PDF: LOEVEME, TOUS -UNISEX (coincidencia aproximada 73%). Revisar variante y datos antes de rellenar.
+- **Nº 63 · página 20 — Inspirado en Tous Loveme The Onyx**. Entrada más parecida del PDF: TOUS LOVEME THE ONIX "NOVEDAD" (coincidencia aproximada 75%). Revisar variante y datos antes de rellenar.
+- **Nº 64 · página 21 — Inspirado en Chanel N5 EDP de Chanel**. Entrada más parecida del PDF: Chanel No 5 Eau de Parfum de Chanel (coincidencia aproximada 94%). Revisar variante y datos antes de rellenar.
+- **Nº 66 · página 21 — Inspirado en Chanel Chance Eau Splendide**. Entrada más parecida del PDF: CHANEL CHANCE EAU SPLENDIDE                              "NOVEDAD" (coincidencia aproximada 85%). Revisar variante y datos antes de rellenar.
+- **Nº 67 · página 21 — Inspirado en Chance Eau de Parfum de Chanel**. Entrada más parecida del PDF: CHANCE, EAU TENDRE – CHANEL (coincidencia aproximada 79%). Revisar variante y datos antes de rellenar.
+- **Nº 69 · página 21 — Inspirado en Flora Georgeus Gardenia de Gucci**. Entrada más parecida del PDF: FLORA GORGEOUS GARDENIA - GUCCI (coincidencia aproximada 97%). Revisar variante y datos antes de rellenar.
+- **Nº 74 · página 22 — Inspirado enArmani Code for Women de Giorgio Armani**. Entrada más parecida del PDF: Armani Code for Women de Giorgio Armani (coincidencia aproximada 97%). Revisar variante y datos antes de rellenar.
+- **Nº 76 · página 22 — Inspirado en Because It’s You de Emporio Armani**. Entrada más parecida del PDF: BECAUSE ITS YOU, EMPORIO ARMANI (coincidencia aproximada 98%). Revisar variante y datos antes de rellenar.
+- **Nº 79 · página 22 — Inspirado en Power of You de Emporio Armani**. Entrada más parecida del PDF: BECAUSE ITS YOU, EMPORIO ARMANI (coincidencia aproximada 74%). Revisar variante y datos antes de rellenar.
+- **Nº 83 · página 23 — Inspirado en Very Good Girl Glam de Carolina Herrera**. Entrada más parecida del PDF: VERY GOOD GIRL, CAROLINA HERRERA (coincidencia aproximada 92%). Revisar variante y datos antes de rellenar.
+- **Nº 84 · página 23 — Inspirado en Very Good Girl Elixir de Carolina Herrera**. Entrada más parecida del PDF: VERY GOOD GIRL, CAROLINA HERRERA (coincidencia aproximada 90%). Revisar variante y datos antes de rellenar.
+- **Nº 85 · página 23 — Inspirado en La Bomba de Carolina Herrera**. Entrada más parecida del PDF: LA BOMBA Carolina Herrera **NOVEDAD** (coincidencia aproximada 86%). Revisar variante y datos antes de rellenar.
+- **Nº 86 · página 23 — Inspirado en Good Girl Gold de Carolina Herrera**. Entrada más parecida del PDF: Good Girl de Carolina Herrera (coincidencia aproximada 91%). Revisar variante y datos antes de rellenar.
+- **Nº 87 · página 23 — Inspirado en Good Girl Jasmine Absolute de Carolina Herrera**. Entrada más parecida del PDF: GOOD GIRL BLUSH – CAROLINA HERRERA (coincidencia aproximada 80%). Revisar variante y datos antes de rellenar.
+- **Nº 88 · página 24 — Inspirado en Zadig Eau de Parfum**. Entrada más parecida del PDF: ZADIG & VOLTAIRE this is Her (coincidencia aproximada 32%). Revisar variante y datos antes de rellenar.
+- **Nº 95 · página 24 — Inspirado en La Vie Est Belle Elixir de Lancome**. Entrada más parecida del PDF: LA VIDA ES BELLA ELIXIR-LANCOME (coincidencia aproximada 90%). Revisar variante y datos antes de rellenar.
+- **Nº 96 · página 25 — Inspirado en La Vie Est Belle Vanille Nude de Lancome**. Entrada más parecida del PDF: La Vie Est Belle Vanille Nude Lancôme "NOVEDAD" (coincidencia aproximada 90%). Revisar variante y datos antes de rellenar.
+- **Nº 97 · página 25 — Inspirado en Lady Million de Paco Rabbane**. Entrada más parecida del PDF: Lady Million de Paco Rabanne (coincidencia aproximada 96%). Revisar variante y datos antes de rellenar.
+- **Nº 98 · página 25 — Inspirado en Million Gold Rabbane para Mujeres de Paco Rabbane**. Entrada más parecida del PDF: Million Gold Rabanne para Mujeres (coincidencia aproximada 81%). Revisar variante y datos antes de rellenar.
+- **Nº 104 · página 26 — Inspirado en Miss Dior Blooming Bouquet de Dior**. Entrada más parecida del PDF: MISS DIOR BLOOMING BOUQUET (coincidencia aproximada 91%). Revisar variante y datos antes de rellenar.
+- **Nº 108 · página 26 — Inspirado en Alien Goddess de Thierry Mugler**. Entrada más parecida del PDF: Alien de Thierry Mugler (coincidencia aproximada 83%). Revisar variante y datos antes de rellenar.
+- **Nº 109 · página 26 — Inspirado en Ángel Elixir de Thierry Mugler**. Entrada más parecida del PDF: ANGEL DE THIERRY MUGLER (coincidencia aproximada 85%). Revisar variante y datos antes de rellenar.
+- **Nº 114 · página 27 — Inspirado en Libre Yves Saint Laurent for Woman**. Entrada más parecida del PDF: Paris de Yves Saint Laurent (coincidencia aproximada 77%). Revisar variante y datos antes de rellenar.
+- **Nº 115 · página 27 — Inspirado en Libre Intense Yves Saint Laurent**. Entrada más parecida del PDF: Paris de Yves Saint Laurent (coincidencia aproximada 75%). Revisar variante y datos antes de rellenar.
+- **Nº 121 · página 28 — Inspirado en Q by Dolce&Gabbana**. Entrada más parecida del PDF: The One de Dolce&Gabbana (coincidencia aproximada 80%). Revisar variante y datos antes de rellenar.
+- **Nº 124 · página 28 — Inspirado en Devotion Intense de Dolce&Gabbana**. Entrada más parecida del PDF: DEVOTION INTENSE- DOLCE GABANNA (coincidencia aproximada 97%). Revisar variante y datos antes de rellenar.
+- **Nº 127 · página 28 — Inspirado en Agua Drop Loewe**. Entrada más parecida del PDF: Agua Drop Loewe (coincidencia aproximada 100%). Revisar variante y datos antes de rellenar.
+- **Nº 129 · página 29 — Inspirado en Olympea de Paco Rabbane**. Entrada más parecida del PDF: Olympea de Paco Rabanne (coincidencia aproximada 95%). Revisar variante y datos antes de rellenar.
+- **Nº 130 · página 29 — Inspirado en Olympea Intense de Paco Rabbane**. Entrada más parecida del PDF: Olympea de Paco Rabanne (coincidencia aproximada 79%). Revisar variante y datos antes de rellenar.
+- **Nº 131 · página 29 — Inspirado en Pure XS For Her de Paco Rabbane**. Entrada más parecida del PDF: PURE XS FOR HER (coincidencia aproximada 70%). Revisar variante y datos antes de rellenar.
+- **Nº 132 · página 29 — Inspirado en Fame de Paco Rabbane**. Entrada más parecida del PDF: FAME - PACO RABANNE (coincidencia aproximada 94%). Revisar variante y datos antes de rellenar.
+- **Nº 133 · página 29 — Inspirado en Olympea Parfum de Paco Rabbane**. Entrada más parecida del PDF: Olympea de Paco Rabanne (coincidencia aproximada 95%). Revisar variante y datos antes de rellenar.
+- **Nº 134 · página 29 — Inspirado en Fame in Love de Paco Rabbane**. Entrada más parecida del PDF: FAME IN LOVE- PACO RABANNE **NOVEDAD* (coincidencia aproximada 83%). Revisar variante y datos antes de rellenar.
+- **Nº 135 · página 29 — Inspirado en Euphoria Magnetic Elixir de Calvin Klein**. Entrada más parecida del PDF: EUPHORIA MAGNETIC ELIXIR/Ck *NOVEDAD* (coincidencia aproximada 75%). Revisar variante y datos antes de rellenar.
+- **Nº 136 · página 30 — Inspirado en Valentino Born In Roma Donna**. Entrada más parecida del PDF: VALENTINO DONNA BORN IN ROMA – VALENTINO (coincidencia aproximada 73%). Revisar variante y datos antes de rellenar.
+- **Nº 138 · página 30 — Inspirado en Valentino Born In Roma Green Stravaganza Donna**. Entrada más parecida del PDF: VALENTINO DONNA BORN IN ROMA – VALENTINO (coincidencia aproximada 67%). Revisar variante y datos antes de rellenar.
+- **Nº 139 · página 30 — Inspirado en Vendetta Donna 2026 Valentino**. Entrada más parecida del PDF: VENDETTA DONNA 2026 VALENTINO próximamente (coincidencia aproximada 82%). Revisar variante y datos antes de rellenar.
+- **Nº 142 · página 30 — Inspirado en Divine Elixir de Jean Paul Gaultier**. Entrada más parecida del PDF: Divine Couture Jean Paul Gaultier (coincidencia aproximada 83%). Revisar variante y datos antes de rellenar.
+- **Nº 143 · página 30 — Inspirado en Gaultier Divine Couture de Jean Paul Gaultier**. Entrada más parecida del PDF: GAULTIER DIVINE – JEAN PAUL GAULTIER (coincidencia aproximada 90%). Revisar variante y datos antes de rellenar.
+- **Nº 144 · página 31 — Inspirado en La Favorite de Jean Paul Gaultier**. Entrada más parecida del PDF: LA FAVORITE JEAN PAUL GAULTIER próximamente (coincidencia aproximada 82%). Revisar variante y datos antes de rellenar.
+- **Nº 148 · página 31 — Inspirado en L´Interdit Rouge EDP de Givenchy**. Entrada más parecida del PDF: L’INTERDIT, GIVENCHY (coincidencia aproximada 86%). Revisar variante y datos antes de rellenar.
+- **Nº 150 · página 31 — Inspirado en Goddess Burberry**. Entrada más parecida del PDF: Goddess Burberry **NOVEDAD** (coincidencia aproximada 80%). Revisar variante y datos antes de rellenar.
+- **Nº 152 · página 32 — Inspirado en Hugo Boss The Scent For Her de Hugo Boss**. Entrada más parecida del PDF: Boss The Scent For Her de Hugo Boss (coincidencia aproximada 92%). Revisar variante y datos antes de rellenar.
+- **Nº 154 · página 32 — Inspirado en Bond No.9 Bleecker Street ¨La Bichota¨**. Entrada más parecida del PDF: La Vie Est Belle Rose Extraordinaire Lancôme (coincidencia aproximada 40%). Revisar variante y datos antes de rellenar.

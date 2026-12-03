@@ -1,0 +1,955 @@
+[
+  {
+    "id": "001",
+    "name": "KILL BILL (Part I)",
+    "inspiration": "Inspirado en Calvin Klein CK One",
+    "details": [
+      "Familia olfativa: Cítrica Aromática para Hombres y Mujeres.",
+      "Notas de Salida: Aceite de naranja y jengibre.",
+      "Notas de Corazón:  notas acuosas y té.",
+      "Notas de Fondo: almizcle, cedro, ámbar y pachulí."
+    ],
+    "range": "Gama media",
+    "image": "img/001.webp"
+  },
+  {
+    "id": "002",
+    "name": "KILL BILL (Part II)",
+    "inspiration": "Inspirado en Calvin Klein CK Everyone",
+    "details": [
+      "Familia olfativa: Cítrica Aromática para Hombres y Mujeres.",
+      "Notas de Salida: limón (lima ácida), notas verdes, bergamota, mandarina, piña,cardamomo y papaya.",
+      "Notas de Corazón: lirio de los valles, jazmín, violeta, nuez moscada, rosa, raíz de lirio y fresa.",
+      "Notas de Fondo: acordes verdes, almizcle, cedro, sándalo, musgo de roble, té verde y ámbar."
+    ],
+    "range": "Gama media",
+    "image": "img/002.webp"
+  },
+  {
+    "id": "003",
+    "name": "WATERWORLD",
+    "inspiration": "Inspirado en Cool Water de Davidoff",
+    "details": [
+      "Familia olfativa: Aromática Acuática para Hombres.",
+      "Notas de Salida: agua de mar, menta, notas verdes, lavanda, cilantro, romero y calone.Notas de Corazón: sándalo, jazmín, neroli y geranio.Notas de Fondo: almizcle, musgo de roble, cedro, tabaco y ámbar."
+    ],
+    "range": "Gama media",
+    "image": "img/003.webp"
+  },
+  {
+    "id": "004",
+    "name": "AMERICAN BEAUTY (Part I)",
+    "inspiration": "Inspirado en Agua Fresca de Adolfo Dominguez.",
+    "details": [
+      "Familia olfativa: Aromáticva Fougére.Notas de Salida: petit grain, bergamota, mejorana, mandarina y abrótano.Notas de Corazón: lavanda, romero, bayas de enebro, esclarea, pimienta y cilantro. Notas de Fondo: vetiver, pino, musgo de roble, sándalo, almizcle y pachulí"
+    ],
+    "range": "Gama media",
+    "image": "img/004.webp"
+  },
+  {
+    "id": "005",
+    "name": "GOODFELLAS (Part I)",
+    "inspiration": "Inspirado en Guilty pour Homme de Gucci",
+    "details": [
+      "Familia olfativa: Amaderada Aromática para Hombres. Notas de Salida: lavanda y limón de Amalfi (lima de Amalfi).Nota de Corazón: flor del naranjo africano.Notas de Fondo: pachulí, cedro de Virginia y vainilla."
+    ],
+    "range": "Gama media",
+    "image": "img/005.webp"
+  },
+  {
+    "id": "006",
+    "name": "FAST & FURIOUS (Part I)",
+    "inspiration": "Inspirado en Only the brave de Diesel",
+    "details": [
+      "Familia olfativa: Oriental Amaderada para Hombres. Notas de Salida:  limón de Amalfi (lima de Amalfi) y mandarina.Notas de Corazón:  cedro de Virginia, cilantro y violeta.Notas de Fondo: ládano francés, ámbar, styrax, benjuí y cuero."
+    ],
+    "range": "Gama media",
+    "image": "img/006.webp"
+  },
+  {
+    "id": "007",
+    "name": "FAST & FURIOUS (Part II)",
+    "inspiration": "Inspirado en Bad de Diesel",
+    "details": [
+      "Familia olfativa: Amaderada Aromática para Hombres.Notas de Salida: bergamota, lavanda y cardamomo. Nota de Corazón: caviar.Notas de Fondo:  tabaco, raíz de lirio y notas amaderadas."
+    ],
+    "range": "Gama media",
+    "image": "img/007.webp"
+  },
+  {
+    "id": "008",
+    "name": "LA DOLCE VITA (Part I)",
+    "inspiration": "Inspirado en The One for Men de Dolce&Gabbana",
+    "details": [
+      "Familia olfativa: Amaderada Especiada para Hombres. Notas de Salida: cilantro, albahaca y toronja (pomelo).Notas de Corazón: jengibre, flor de azahar del naranjo y cardamomo. Notas de Fondo: ámbar, cedro y tabaco."
+    ],
+    "range": "Gama media",
+    "image": "img/008.webp"
+  },
+  {
+    "id": "009",
+    "name": "LA DOLCE VITA (PART II)",
+    "inspiration": "Inspirado en K de Dolce&Gabbana",
+    "details": [
+      "Familia Olfativa: Amaderada AromáticaNotas de Salida: Cítricos, naranja sanguina, limón siciliano y bayas de enebro. Notas de corazón: Esclarea, pimiento morrón, geranio y lavanda.Notas de Fondo: Cedro, vetiver y pachulí."
+    ],
+    "range": "Gama media",
+    "image": "img/009.webp"
+  },
+  {
+    "id": "010",
+    "name": "LA DOLCE VITA (PART III)",
+    "inspiration": "Inspirado en Light Blue Summer Vibes de Dolce&Gabbana",
+    "details": [
+      "Familia olfativa: Amaderada Aromática para Hombres. Nota de Salida: limón siciliano (lima siciliana).Nota de Corazón: ciprés.Nota de Fondo: Amberwood."
+    ],
+    "range": "Gama media",
+    "image": "img/010.webp"
+  },
+  {
+    "id": "011",
+    "name": "LA DOLCE VITA (Part IV)",
+    "inspiration": "Inspirado en Devotion Hombre de Dolce&Gabbana",
+    "details": [
+      "Familia olfativa: Amaderada Especiada para Hombres. Nota de Salida:  limón (lima ácida).Nota de Corazón:  café.Nota de Fondo: pachulí."
+    ],
+    "range": "Gama media",
+    "image": "img/011.webp"
+  },
+  {
+    "id": "012",
+    "name": "ARMAGEDDON {Part I}",
+    "inspiration": "Inspirado en Acqua di Gio de Giorgio Armani",
+    "details": [
+      "Familia olfativa: Aromática Acuática para Hombres.Notas de Salida: naranja, lima, mandarina, jazmín, bergamota, limón y neroli.Notas de Corazón: ciclamen, nuez moscada, reseda, cilantro, violeta, fresia, notas marinas, durazno (melocotón), jacinto, rosa, jazmín, romero y calone.Notas de Fondo: ámbar, pachulí, musgo de roble, cedro y almizcle blanco."
+    ],
+    "range": "Gama media",
+    "image": "img/012.webp"
+  },
+  {
+    "id": "013",
+    "name": "ARMAGEDDON (Part II)",
+    "inspiration": "Acqua di Gio Profondo de Giorgio Armani",
+    "details": [
+      "Familia olfativa: Aromática Acuática para Hombre. Notas de Salida: Notas marinas y mandarina verde.Nota de Corazón: mimosa.Notas de Fondo: pachulí y ládano."
+    ],
+    "range": "Gama media",
+    "image": "img/013.webp"
+  },
+  {
+    "id": "014",
+    "name": "ARMAGEDDON (Part III)",
+    "inspiration": "Inspirado en Armani Code de Giorgio Armani",
+    "details": [
+      "Familia olfativa: Oriental Especiada para Hombres. Notas de Salida: bergamota y limón (lima ácida).Notas de Corazón: anís estrellado, flor del olivo y madera de gaiac. Notas de Fondo: cuero , tabaco y haba tonka"
+    ],
+    "range": "Gama media",
+    "image": "img/014.webp"
+  },
+  {
+    "id": "015",
+    "name": "ARMAGEDON (Part VII)",
+    "inspiration": "Inspirado en Stronger with you de Emporio Armani",
+    "details": [
+      "Familia olfativa: Aromática Fougère.  Notas de Salida: castaña y azúcar.    Notas de Corazón: salvia y lavanda.Notas de Fondo: vainilla y humo."
+    ],
+    "range": "Gama media",
+    "image": "img/015.webp"
+  },
+  {
+    "id": "016",
+    "name": "ARMAGEDON (Part VIII)",
+    "inspiration": "Inspirado en Stronger with you Intensily de Emporio Armani",
+    "details": [
+      "Familia olfativa: Oriental Fougère para Hombres. Notas de Salida: pimienta rosa, enebro de Virginia y violeta.Notas de Corazón: tófe, canela, lavanda y salvia.Notas de Fondo: vainilla, ámbar, haba tonka y gamuza."
+    ],
+    "range": "Gama media",
+    "image": "img/016.webp"
+  },
+  {
+    "id": "017",
+    "name": "ARMAGEDDON {Part IX}",
+    "inspiration": "Inspirado en Stronger with you Powerfully de Emporio Armani",
+    "details": [
+      "Familia olfativa: Oriental Vainilla para Hombres. Notas de Salida: cereza y mandarina.Notas de Corazón: especias y lavanda.Notas de Fondo: castaña, vainilla y Amberwood."
+    ],
+    "range": "Gama media",
+    "image": "img/017.webp"
+  },
+  {
+    "id": "018",
+    "name": "EL JEFE (Part I)",
+    "inspiration": "Inspirado en Boss Bottled de Hugo Boss",
+    "details": [
+      "Familia olfativa: Amaderada Especiada para Hombres.Notas de Salida: ciruela, musgo de roble, manzana, limón (lima ácida), bergamota y geranio. Notas de Corazón: caoba, clavel y canela.Notas de Fondo: sándalo, olivo, vainilla, vetiver y cedro."
+    ],
+    "range": "Gama media",
+    "image": "img/018.webp"
+  },
+  {
+    "id": "019",
+    "name": "EL JEFE (Part II)",
+    "inspiration": "Inspirado en Boss Bottled Elixir de Hugo Boss",
+    "details": [
+      "Familia olfativa: Ámbar Especiada para Hombres. Notas de Salida: Incienso y cardamomo. Notas de Corazón: pachulí y vetiver.Notas de Fondo: ládano y cedro."
+    ],
+    "range": "Gama media",
+    "image": "img/019.webp"
+  },
+  {
+    "id": "020",
+    "name": "EL JEFE (Part III)",
+    "inspiration": "Inspirado en Hugo de Hugo Boss",
+    "details": [
+      "Familia olfativa: Aromática Verde para Hombres.Notas de Salida: lavanda, manzana verde, menta, toronja (pomelo) y albahaca. Notas de Corazón: clavel, salvia, geranio y jazmín.Notas de Fondo: pachulí, abeto y cedro."
+    ],
+    "range": "Gama media",
+    "image": "img/020.webp"
+  },
+  {
+    "id": "021",
+    "name": "EL JEFE (Part IV)",
+    "inspiration": "Inspirado en Boss The Scent de Hugo Boss",
+    "details": [
+      "Familia olfativa: Aromática Especiada para Hombres. Nota de Salida: jengibre.Notas de Corazón: lavanda y maninka. Nota de Fondo: cuero."
+    ],
+    "range": "Gama media",
+    "image": "img/021.webp"
+  },
+  {
+    "id": "022",
+    "name": "ROBIN HOOD (Part I)",
+    "inspiration": "Inspirado en Black XS Paco Rabanne",
+    "details": [
+      "Familia olfativa: Oriental Amaderada para Hombres.Notas de Salida: salvia y limón (lima ácida).Notas de Corazón: bálsamo de Tolú, cardamomo negro, canela y praliné.Notas de Fondo: pachulí, ámbar negro y palo de rosa de Brasil."
+    ],
+    "range": "Gama media",
+    "image": "img/022.webp"
+  },
+  {
+    "id": "023",
+    "name": "ROBIN HOOD (Part II)",
+    "inspiration": "Inspirado en Pure XS Paco Rabbane",
+    "details": [
+      "Familia olfativa: Aromática Especiada.Notas de Salida: jengibre, tomillo, toronja (pomelo), bergamota y acordes verdes.Notas de Corazón: vainilla, Licor, canela, cuero y manzana.Notas de Fondo: mirra, azúcar, cedro, notas amaderadas, cachemira y pachulí."
+    ],
+    "range": "Gama media",
+    "image": "img/023.webp"
+  },
+  {
+    "id": "024",
+    "name": "ROBIN HOOD (Part III)",
+    "inspiration": "Inspirado en Pure XS Night Paco Rabbane",
+    "details": [
+      "Familia olfativa: Ámbar Especiada para Hombres.Notas de Salida: ginseng y jengibre.Notas de Corazón: cacao, vainilla y canela.Notas de Fondo: caramelo y mirra."
+    ],
+    "range": "Gama media",
+    "image": "img/024.webp"
+  },
+  {
+    "id": "025",
+    "name": "ROBIN HOOD (Part IV)",
+    "inspiration": "Inspirado en Ultraviolet de Paco Rabbane",
+    "details": [
+      "Familia olfativa: Oriental Amaderada para Hombres. Notas de Salida: ámbar y menta.Notas de Corazón: vetiver, pimienta y notas especiadas. Notas de Fondo: musgo de roble y vainilla."
+    ],
+    "range": "Gama media",
+    "image": "img/025.webp"
+  },
+  {
+    "id": "026",
+    "name": "ROBIN HOOD (Part V)",
+    "inspiration": "Inspirado en Phantom de Paco Rabanne",
+    "details": [
+      "Familia Olfativa: Amaderada Aromática.Nota de Salida: lavanda, Entusiasmo de limón y limón de Amalfi (lima de Amalfi). Notas de Corazón: lavanda, manzana, notas terrosas, humo y pachulí.Notas de Fondo: lavanda, vainilla y vetiver."
+    ],
+    "range": "Gama media",
+    "image": "img/026.webp"
+  },
+  {
+    "id": "027",
+    "name": "WOLF",
+    "inspiration": "Inspirado en SpiceBomb Extreme Viktor&Rolf",
+    "details": [
+      "Familia olfativa: Oriental Especiada para Hombres. Notas: vainilla, tabaco, canela, comino, Whisky Bourbon y azafrán."
+    ],
+    "range": "Gama media",
+    "image": "img/027.webp"
+  },
+  {
+    "id": "028",
+    "name": "VENEZIA (Part I)",
+    "inspiration": "Inspirado en Valentino Uomo Born in Roma",
+    "details": [
+      "Familia olfativa: Amaderada Especiada para Hombres. Notas de Salida: notas minerales, hojas de violeta y sal.Notas de Corazón: jengibre y salvia.Notas de Fondo: notas amaderadas y vetiver."
+    ],
+    "range": "Gama media",
+    "image": "img/028.webp"
+  },
+  {
+    "id": "029",
+    "name": "VENEZIA (Part II)",
+    "inspiration": "Inspirado en Valentino Uomo Born in Roma Green Stravaganza",
+    "details": [
+      "Familia olfativa: Ámbar Fougère.Nota de Salida: bergamota de Calabria.Nota de Corazón: café.Nota de Fondo: vetiver."
+    ],
+    "range": "Gama media",
+    "image": "img/029.webp"
+  },
+  {
+    "id": "030",
+    "name": "VENEZIA (PART III)",
+    "inspiration": "Inspirado en Valentino Uomo Born in Roma Purple Melancholia",
+    "details": [
+      "Familia olfativa: Aromática para Hombres. Nota de Salida: cardamomo.Notas de Corazón: coco y lavanda.Nota de Fondo: Amberwood."
+    ],
+    "range": "Gama media",
+    "image": "img/030.webp"
+  },
+  {
+    "id": "031",
+    "name": "BLADE RUNNER (Part I)",
+    "inspiration": "Inspirado en Polo Blue de Ralph Lauren",
+    "details": [
+      "Familia olfativa: Aromática Fougère para Hombres.Notas de Salida: melón, mandarina y pepino.Notas de Corazón: albahaca, salvia y geranio.Notas de Fondo: almizcle, notas amaderadas y gamuza."
+    ],
+    "range": "Gama media",
+    "image": "img/031.webp"
+  },
+  {
+    "id": "032",
+    "name": "EASY A (Part I)",
+    "inspiration": "Inspirado en L’eau d’Issey Pour Homme de Issey Miyake",
+    "details": [
+      "Familia olfativa: Amaderada Acuática para Hombres.Notas de Salida: cilantro, ciprés, mandarina, estragón, yuzu, cedrón, salvia, bergamota, limón y calone.Notas de Corazón: nuez moscada, reseda, canela de Ceylan, geranio bourbon, azafrán, lirio de los valles y flor de loto azul.Notas de Fondo: vetiver de Tahití, almizcle, sándalo, cedro, ámbar y tabaco."
+    ],
+    "range": "Gama media",
+    "image": "img/032.webp"
+  },
+  {
+    "id": "033",
+    "name": "EASY A (Part II)",
+    "inspiration": "Inspirado en Le Sel d’Issey",
+    "details": [
+      "Familia olfativa: Amaderada Acuática para Hombres. Notas de Salida: sal de mar y jengibre.Notas de Corazón: algas marinas y vetiver. Notas de Fondo: cedro y musgo de roble."
+    ],
+    "range": "Gama media",
+    "image": "img/033.webp"
+  },
+  {
+    "id": "034",
+    "name": "CARRIE (Part CCXII)",
+    "inspiration": "Inspirado en 212 Men de Carolina Herrera",
+    "details": [
+      "Familia olfativa: Almizcle Amaderado Floral para Hombres.Notas de Salida: especias, petit grain, lavanda, notas verdes, toronja y bergamota.Notas de Corazón: jengibre, gardenia, violeta y salvia.Notas de Fondo: ládano, sándalo, almizcle, madera de gaiac, vetiver e incienso."
+    ],
+    "range": "Gama media",
+    "image": "img/034.webp"
+  },
+  {
+    "id": "035",
+    "name": "CARRIE (Part CCXIII)",
+    "inspiration": "Inspirado en 212 VIP Men de Carolina Herrera",
+    "details": [
+      "Familia olfativa: Oriental Amaderada para Hombres.Notas de Salida: lima (limón verde), caviar, pimienta, jengibre y maracuyá. Notas de Corazón: especias, vodka, ginebra y menta.Notas de Fondo: ámbar, cuero y notas amaderadas."
+    ],
+    "range": "Gama media",
+    "image": "img/035.webp"
+  },
+  {
+    "id": "036",
+    "name": "CARRIE (Part CCXIV)",
+    "inspiration": "Inspirado en 212 Heroes de Carolina Herrera",
+    "details": [
+      "Familia Olfativa: Aromática Frutal.Notas de Salida: pera, marihuana (cannabis) y jengibre. Notas de Corazón: geranio y salvia.Notas de Fondo: almizcle y cuero"
+    ],
+    "range": "Gama media",
+    "image": "img/036.webp"
+  },
+  {
+    "id": "037",
+    "name": "CARRIE (Part I)",
+    "inspiration": "Inspirado en Bad Boy de Carolina Herrera",
+    "details": [
+      "Familia Olfativa: Oriental Especiada.Notas de Salida: Bergamota, pimienta negra y pimienta blanca. Notas de Corazón: Cedro y Salvia.Notas de Fondo: Haba tonka, cacao y amberwood"
+    ],
+    "range": "Gama media",
+    "image": "img/037.webp"
+  },
+  {
+    "id": "038",
+    "name": "CARRIE (Part II)",
+    "inspiration": "Inspirado en Bad Boy Elixir de Carolina Herrera",
+    "details": [
+      "Familia olfativa: Oriental Amaderada para Hombres. Nota de Salida: salvia.Nota de Corazón: cuero.Nota de Fondo: cedro."
+    ],
+    "range": "Gama media",
+    "image": "img/038.webp"
+  },
+  {
+    "id": "039",
+    "name": "AMEN",
+    "inspiration": "Inspirado en Thierry Mugler A Men",
+    "details": [
+      "Familia olfativa: Oriental Amaderada para Hombres.Notas de Salida: cilantro, lavanda, notas verdes, notas afrutadas y especiadas, menta y bergamota.Notas de Corazón: miel, pachulí, jazmín, leche, caramelo, lirio de los valles y cedro. Notas de Fondo: sándalo, haba tonka, ámbar, pachulí, almizcle, benjuí, vainilla y café."
+    ],
+    "range": "Gama media",
+    "image": "img/039.webp"
+  },
+  {
+    "id": "040",
+    "name": "LE MANS (Part I)",
+    "inspiration": "Inspirado en Le Male de Jean Paul Gaultier",
+    "details": [
+      "Familia olfativa: Oriental Fougère para Hombres.Notas de Salida: abrótano, lavanda, menta, bergamota y cardamomo. Notas de Corazón: alcaravea, flor de azahar del naranjo y canela.Notas de Fondo: sándalo, haba tonka, ámbar, vainilla y cedro."
+    ],
+    "range": "Gama media",
+    "image": "img/040.webp"
+  },
+  {
+    "id": "041",
+    "name": "LE MANS (Part II)",
+    "inspiration": "Inspirado en Ultra Male de Jean Paul Gaultier",
+    "details": [
+      "Familia olfativa: Oriental Fougère para Hombres.",
+      "Notas de Salida: bergamota, pera, menta, lavanda y limón.",
+      "Notas de Corazón: canela, esclarea y alcaravea.",
+      "Notas de Fondo: vaina de vainilla negra, ámbar. cedro y pachulí."
+    ],
+    "range": "Gama media",
+    "image": "img/041.webp"
+  },
+  {
+    "id": "042",
+    "name": "LE MANS (Part III)",
+    "inspiration": "Inspirado en Le Male Elixir de Jean Paul Gaultier",
+    "details": [
+      "Familia olfativa: Ámbar Fougere para Hombres.",
+      "Notas de Salida: lavanda y menta",
+      "Notas de Corazón: vainilla y benjuí.",
+      "Notas de Fondo: miel, haba tonka y tabaco."
+    ],
+    "range": "Gama media",
+    "image": "img/042.webp"
+  },
+  {
+    "id": "043",
+    "name": "LAWRENCE OF ARABIA (Part I)",
+    "inspiration": "Inspirado en L’Homme de Yves Saint Laurent",
+    "details": [
+      "Familia olfativa: Almizcle Amaderado Floral para Hombres.Notas de Salida: jengibre, bergamota y limón.Notas de Corazón: especias, pimienta blanca, albahaca y hojas de violeta. Notas de Fondo: haba tonka, vetiver de Tahití y cedro."
+    ],
+    "range": "Gama media",
+    "image": "img/043.webp"
+  },
+  {
+    "id": "044",
+    "name": "LAWRENCE OF ARABIA (Part II)",
+    "inspiration": "Inspirado en Y de Yves Saint Laurent",
+    "details": [
+      "Familia olfativa: Amaderada Aromática.Notas de Salida: bergamota, aldehídos, jengibre, limón y menta.Notas de Corazón: hojas de violeta, salvia, geranio, manzana y piña. Notas de Fondo: almizcle, ámbar gris, incienso, abeto balsámico, cedro y vetiver."
+    ],
+    "range": "Gama media",
+    "image": "img/044.webp"
+  },
+  {
+    "id": "045",
+    "name": "AMERICAN FICTION",
+    "inspiration": "Inspirado en Fierce de Abercrombie & Fitch",
+    "details": [
+      "Familia olfativa: Amaderada Aromática para Hombres.Notas de Salida: petit grain, cardamomo, limón, naranja y abetoNotas de Corazón: jazmín, romero, rosa y lirio de los valles Notas de Fondo: vetiver, almizcle, musgo de roble y palo de rosa de Brasil"
+    ],
+    "range": "Gama media",
+    "image": "img/045.webp"
+  },
+  {
+    "id": "046",
+    "name": "V OF VENDETTA",
+    "inspiration": "Inspirado en Eros de Versace",
+    "details": [
+      "Familia olfativa: Aromática Fougere para Hombres.Notas de Salida: menta, manzana verde y limón.Notas de Corazón: haba tonka, geranio y ambroxan. Notas de Fondo: vainilla de Madagascar, vetiver, musgo de roble, cedro de Virginia y cedro de Atlas."
+    ],
+    "range": "Gama media",
+    "image": "img/046.webp"
+  },
+  {
+    "id": "047",
+    "name": "ZODIAC",
+    "inspiration": "Inspirado en Zadig & Voltaire This is him",
+    "details": [
+      "Familia olfativa: Oriental floral.Notas de Salida: toronja y pimienta negraNotas de Corazón: incienso y vainilla. Notas de Fondo: sándalo."
+    ],
+    "range": "Gama media",
+    "image": "img/047.webp"
+  },
+  {
+    "id": "048",
+    "name": "MILLION DOLLAR BABY (Part III)",
+    "inspiration": "Inspirado en One Million Lucky de Paco Rabbane",
+    "details": [
+      "Familia olfativa: Amaderada para Hombres.Notas de Salida: ciruela, notas ozónicas, toronjas y bergamota.Notas de Corazón: avellana, miel, cedro, madera de cachemira, flor de azahar del naranjo y jazmín. Notas de Fondo: Amberwood, pachulí, musgo de roble y vetiver."
+    ],
+    "range": "Gama media",
+    "image": "img/048.webp"
+  },
+  {
+    "id": "049",
+    "name": "THE GREAT GATSBY (Part I)",
+    "inspiration": "Inspirado en Le Beau de Jean Paul Gaultier",
+    "details": [
+      "Familia olfativa: Amaderada Aromática.Notas de Salida: bergamota.Notas de Corazón: coco. Notas de Fondo: haba tonka."
+    ],
+    "range": "Gama media",
+    "image": "img/049.webp"
+  },
+  {
+    "id": "050",
+    "name": "THE GREAT GATSBY (Part II)",
+    "inspiration": "Inspirado en Le Beau Paradise Garden de Jean Paul Gaultier",
+    "details": [
+      "Notas de Salida: notas acuosas, notas verdes, menta y jengibre.Notas de Corazón: coco, higo y sal. Notas de Fondo: sándalo y haba tonka."
+    ],
+    "range": "Gama media",
+    "image": "img/050.webp"
+  },
+  {
+    "id": "051",
+    "name": "THE GREAT GATSBY (Part III)",
+    "inspiration": "Inspirado en Scandal Pour Homme de Jean Paul Gaultier",
+    "details": [
+      "Familia olfativa: Oriental Amaderada.Notas de Salida: mandarina y esclarea.Notas de Corazón: caramelo y haba tonka. Notas de Fondo: vetiver."
+    ],
+    "range": "Gama media",
+    "image": "img/051.webp"
+  },
+  {
+    "id": "052",
+    "name": "BLACK NARCISSUS",
+    "inspiration": "Inspirado en Bleu Noir de Narciso Rodriguez",
+    "details": [
+      "Familia olfativa: Almizcle Amaderado Floral para Hombres.Notas de Salida: cardamomo, ciprés, bergamota y mandarina.Notas de Corazón: iris, almizcle y gamuza. Notas de Fondo: haba tonka, sándalo, vetiver, cuero y cedro del Atlas."
+    ],
+    "range": "Gama media",
+    "image": "img/052.webp"
+  },
+  {
+    "id": "053",
+    "name": "COLD MOUNTAIN",
+    "inspiration": "Inspirado en Montblanc Legend Spirit",
+    "details": [
+      "Familia olfativa: Amaderada AromáticaNotas de Salida: bergamota, pimienta rosa y toronja.Notas de Corazón: cardamomo, lavanda y notas acuáticas. Notas de Fondo: musgo de roble, almizcle blanco, madera de cachemira y maderas blancas."
+    ],
+    "range": "Gama media",
+    "image": "img/053.webp"
+  },
+  {
+    "id": "054",
+    "name": "SCARFACE",
+    "inspiration": "Inspirado en Scalpers The Club (pirata)",
+    "details": [
+      "Familia olfativa: Amaderada Aromática para Hombres.Notas de Salida: cacao, toronja y salvia.Notas de Corazón: tabaco, lavanda y jengibre. Notas de Fondo: notas amaderadas, ámbar gris, pachulí y vetiver."
+    ],
+    "range": "Gama media",
+    "image": "img/054.webp"
+  },
+  {
+    "id": "055",
+    "name": "ALADDIN (Part I)",
+    "inspiration": "Inspirado en ASAD LATTAFA",
+    "details": [
+      "Familia olfativa: Ámbar para Hombres.Notas de Salida: pimienta negra, tabaco y piña.Notas de Corazón: pachulí, café e iris. Notas de Fondo: vainilla, ámbar, madera seca, benjuí y ládano."
+    ],
+    "range": "Gama media",
+    "image": "img/055.webp"
+  },
+  {
+    "id": "056",
+    "name": "ALADDIN (Part II)",
+    "inspiration": "Inspirado en KHAMRAH LATTAFA",
+    "details": [
+      "Familia olfativa: Oriental Especiada para Hombres y Mujeres.Notas de Salida: canela, nuez moscada y bergamota.Notas de Corazón: dátiles, praliné, nardos y Mahonial. Notas de Fondo: vainilla, haba tonka, Amberwood, mirra, benjuí y Akigalawood."
+    ],
+    "range": "Gama media",
+    "image": "img/056.webp"
+  },
+  {
+    "id": "057",
+    "name": "ALADDIN (Part III)",
+    "inspiration": "Inspirado en KHAMRAH QAHWA LATTAFA",
+    "details": [
+      "Familia olfativa: Oriental Vainilla para Hombres y Mujeres.Notas de Salida: canela, cardamomo y jengibre.Notas de Corazón: praliné, frutas confitadas y flores blancas. Notas de Fondo: vainilla, café, haba tonka, benjuí y almizcle."
+    ],
+    "range": "Gama media",
+    "image": "img/057.webp"
+  },
+  {
+    "id": "058",
+    "name": "ALADDIN (Part IV)",
+    "inspiration": "Inspirado en AJWAD LATTAFA",
+    "details": [
+      "Familia olfativa: Amaderada Aromática para Hombres y Mujeres.Notas de Salida: notas afrutadas.Notas de Corazón: rosa y jazmín. Notas de Fondo: vainilla, almizcle, ámbar y cedro."
+    ],
+    "range": "Gama media",
+    "image": "img/058.webp"
+  },
+  {
+    "id": "059",
+    "name": "ALADDIN (Part V)",
+    "inspiration": "Inspirado en Musamam White Intense Lataffa",
+    "details": [
+      "Familia olfativa: Oriental Floral para Hombres y Mujeres.Notas de Salida: especias, bergamota y naranja.Notas de Corazón: coco, ylang-ylang, ambroxan y Mahonial. Notas de Fondo: sándalo, almizcle y benjuí."
+    ],
+    "range": "Gama media",
+    "image": "img/059.webp"
+  },
+  {
+    "id": "065",
+    "name": "LOVE (Part I)",
+    "inspiration": "Inspirado en Solo Loewe de Loewe",
+    "details": [
+      "Familia olfativa: Oriental para Hombres.Notas de Salida: lavanda, mandarina, bergamota, limón, guayaba, tomillo, romero, madera de cachemira, pachulí y caña agria.Notas de Corazón: aldehídos, nuez moscada, canela, pimienta rosa, menta, alcaravea, anís y naranja tangerinaNotas de Fondo: ámbar, almizcle, musgo de roble, vainilla y notas amaderadas."
+    ],
+    "range": "Gama alta",
+    "image": "img/065.webp"
+  },
+  {
+    "id": "066",
+    "name": "LOVE (Part II)",
+    "inspiration": "Inspirado en Solo Loewe Elixir de Loewe",
+    "details": [
+      "Familia olfativa: Oriental para Hombres.Notas de Salida: lavanda, mandarina y jazmín sambac.Notas de Corazón: raíz de lirio, nuez moscada y canela. Notas de Fondo: incienso de olíbano, estragón, benjuí, ládano y pachulí."
+    ],
+    "range": "Gama alta",
+    "image": "img/066.webp"
+  },
+  {
+    "id": "067",
+    "name": "LOVE (Part III)",
+    "inspiration": "Inspirado en Essencia pour Homme de Loewe",
+    "details": [
+      "Familia olfativa: Aromática Fougere para Hombres.Notas de Salida: abrótano, bayas de enebro, lavanda, notas verdes, estragón, gálbano, bergamota, limón y petit grain.Notas de Corazón: esclarea, nuez moscada, albahaca, jazmín, nerolí, lirio de los valles, rosa, agujas de pino, geranio y grosellas negras.Notas de Fondo: haba tonka, cuero, sándalo, abeto, ámbar, pachulí, almizcle, musgo de roble, vetiver, cedro y styrax."
+    ],
+    "range": "Gama alta",
+    "image": "img/067.webp"
+  },
+  {
+    "id": "068",
+    "name": "LOVE (Part VII)",
+    "inspiration": "Inspirado en Loewe 7 de Loewe",
+    "details": [
+      "Familia olfativa: Almizcle Amaderado Floral para Hombres.Notas de Salida: pimienta y manzana.Notas de Corazón: rosa, lirio de los valles, neroli e incienso.Notas de Fondo: cedro, vetiver y almizcle."
+    ],
+    "range": "Gama alta",
+    "image": "img/068.webp"
+  },
+  {
+    "id": "069",
+    "name": "DORIAN GRAY (Part I)",
+    "inspiration": "Inspirado en Dior Homme de Dior",
+    "details": [
+      "Familia olfativa: CueroNotas de Salida: iris de la Toscana y naranja italiana.Notas de Corazón: cuero y rosa.Notas de Fondo: sándalo, almizcle, ambreta, madera de oud y cedro."
+    ],
+    "range": "Gama alta",
+    "image": "img/069.webp"
+  },
+  {
+    "id": "070",
+    "name": "DORIAN GRAY (Part II)",
+    "inspiration": "Inspirado en Fahrenheit de Dior",
+    "details": [
+      "Familia olfativa: Almizcle Amaderado Floral para Hombres.Notas de Salida: lavanda, mandarina, flor del espino, flor del moscadero, cedro, bergamota, manzanilla y limón.Notas de Corazón: nuez moscada, madreselva, clavel, sándalo, hojas de violeta, jazmín, lirio de los valles y cedro.Notas de Fondo: cuero, haba tonka, ámbar, pachulí, almizcle y vetiver."
+    ],
+    "range": "Gama alta",
+    "image": "img/070.webp"
+  },
+  {
+    "id": "071",
+    "name": "DORIAN GRAY (Part III)",
+    "inspiration": "Inspirado en Sauvage 2015 de Dior",
+    "details": [
+      "Familia olfativa: Aromática Fougere para Hombres.Notas de Salida: pimienta y bergamota de Calabria.Notas de Corazón: geranio, lavanda, pimienta de Sichuan, elemí, pimienta rosa, vetiver y pachulí.Notas de Fondo: cedro, ládano y ambroxan."
+    ],
+    "range": "Gama alta",
+    "image": "img/071.webp"
+  },
+  {
+    "id": "072",
+    "name": "DORIAN GRAY (Part IV)",
+    "inspiration": "Inspirado en Dior Sport de Dior.",
+    "details": [
+      "Familia olfativa: Amaderada Especiada para Hombres.Notas de Salida: limón, bergamota y aldehídos.Notas de Corazón: elemí y pimienta rosa.Notas de Fondo: notas amaderadas, incienso de olíbano y ámbar."
+    ],
+    "range": "Gama alta",
+    "image": "img/072.webp"
+  },
+  {
+    "id": "073",
+    "name": "PREDATOR",
+    "inspiration": "Inspirado en Paradigme de Prada",
+    "details": [
+      "Familia olfativa: Oriental Amaderada para Hombres.Notas de Salida: bergamota de Calabria y almizcle.Notas de Corazón: geranio bourbon y geranio del olor.Notas de Fondo: benjuí, bálsamo del Perú y madera de gaiac."
+    ],
+    "range": "Gama alta",
+    "image": "img/073.webp"
+  },
+  {
+    "id": "074",
+    "name": "CHACAL (Part I)",
+    "inspiration": "Inspirado en Bleu de Chanel",
+    "details": [
+      "Familia olfativa: Amaderada Aromática para Hombres.Notas de Salida: toronja, limón, menta y pimienta rosa.Notas de Corazón: jengibre, nuez moscada, jazmín e Iso E Super.Notas de Fondo: incienso, vetiver, cedro, sándalo, pachulí, ládano y almizcle blanco."
+    ],
+    "range": "Gama alta",
+    "image": "img/074.webp"
+  },
+  {
+    "id": "075",
+    "name": "CHACAL (Part II)",
+    "inspiration": "Inspirado en Egoiste Platinum de Chanel",
+    "details": [
+      "Familia olfativa: Almizcle Amaderado Floral para Hombres.Notas de Salida: romero, lavanda, nerolí y petit grain.Notas de Corazón: gálbano, esclarea, jazmín y geranio.Notas de Fondo: ámbar, sándalo, musgo de roble, vetiver y cedro."
+    ],
+    "range": "Gama alta",
+    "image": "img/075.webp"
+  },
+  {
+    "id": "076",
+    "name": "CHACAL (Part III)",
+    "inspiration": "Inspirado en Allure Homme Sport de Chanel",
+    "details": [
+      "Familia olfativa: Amaderada Especiada para Hombres.Notas de Salida: aldehídos, naranja, mandarina roja y notas marinas.Notas de Corazón: pimienta, nerolí y cedro.Notas de Fondo: haba tonka, ámbar, vainilla, vetiver, almizcle blanco y resina de elemí."
+    ],
+    "range": "Gama alta",
+    "image": "img/076.webp"
+  },
+  {
+    "id": "077",
+    "name": "CHACAL (Part IV)",
+    "inspiration": "Inspirado en Egoiste de Chanel",
+    "details": [
+      "Familia olfativa: Amaderada Especiada para Hombres.Notas de Salida: palo de rosa de Brasil, cilantro, mandarina siciliana y caoba.Notas de Corazón: canela, rosa de Damasco y clavel.Notas de Fondo: sándalo, tabaco, vainilla, cuero, ámbar y almizcle ambreta."
+    ],
+    "range": "Gama alta",
+    "image": "img/077.webp"
+  },
+  {
+    "id": "078",
+    "name": "MILLION DOLLAR BABY (Part I)",
+    "inspiration": "Inspirado en One Million de Paco Rabbane",
+    "details": [
+      "Familia olfativa: Amaderada Especiada para Hombres.Notas de Salida: toronja, menta y mandarina roja.Notas de Corazón: rosa, canela y notas especiadas.Notas de Fondo: cuero, notas amaderadas, ámbar y pachulí hindú."
+    ],
+    "range": "Gama alta",
+    "image": "img/078.webp"
+  },
+  {
+    "id": "079",
+    "name": "MILLION DOLLAR BABY (Part II)",
+    "inspiration": "Inspirado en One Million Prive de Paco Rabbane",
+    "details": [
+      "Familia olfativa: Oriental Amaderada para Hombres.Notas de Salida: mandarina roja y canelaNotas de Corazón: tabaco y mirra.Notas de Fondo: pachulí y haba tonka."
+    ],
+    "range": "Gama alta",
+    "image": "img/079.webp"
+  },
+  {
+    "id": "080",
+    "name": "MILLION DOLLAR BABY (Part IV)",
+    "inspiration": "Inspirado en One Million Elixir de Paco Rabbane",
+    "details": [
+      "Familia olfativa: Ambarada Especiada.Notas de Salida: manzana y davana.Notas de Corazón: rosa de Damasco, osmanto y cedro.Notas de Fondo: vainilla, haba tonka y pachulí."
+    ],
+    "range": "Gama alta",
+    "image": "img/080.webp"
+  },
+  {
+    "id": "081",
+    "name": "MILLION DOLLAR BABY (Part V)",
+    "inspiration": "Inspirado en One Million Golden Oud de Paco Rabbane",
+    "details": [
+      "Familia olfativa: Cuero para Hombres.Notas de Salida: nuez moscada, azafrán, pimienta negra y bergamota.Notas de Corazón: iris, bálsamo de Gurjum cedro y ládano.Notas de Fondo: cuero, madera de oud, pachulí y sándalo."
+    ],
+    "range": "Gama alta",
+    "image": "img/081.webp"
+  },
+  {
+    "id": "082",
+    "name": "MILLION DOLLAR BABY (Part VI)",
+    "inspiration": "Inspirado en Million Gold Intense de Paco Rabbane",
+    "details": [
+      "Familia olfativa: Amaderada Aromática Especiada.Evoca la energía estática que embriaga el oro. Fragancia amaderada ultrasensual y adictiva, que combina mandarina fresca, madera de cedro vibrante y sándalo hechizante"
+    ],
+    "range": "Gama alta",
+    "image": "img/082.webp"
+  },
+  {
+    "id": "083",
+    "name": "MILLION DOLLAR BABY (Part VII)",
+    "inspiration": "Inspirado en One Million Royal de Paco Rabbane",
+    "details": [
+      "Familia olfativa: Oriental Amaderada para Hombres.Notas de Salida: cardamomo. naranja tangerina y bergamota.Notas de Corazón: lavanda, hojas de violeta y salvia.Notas de Fondo: benjuí, cedro y pachulí."
+    ],
+    "range": "Gama alta",
+    "image": "img/083.webp"
+  },
+  {
+    "id": "084",
+    "name": "INVENCIBLE (Part I)",
+    "inspiration": "Inspirado en Invictus de Paco Rabbane",
+    "details": [
+      "Familia olfativa: Amaderada Acuática para Hombres.Notas de Salida: toronja, notas marinas y mandarina.Notas de Corazón: hoja de laurel y jazmín.Notas de Fondo: madera de gaiac, musgo de roble, pachulí y ámbar gris."
+    ],
+    "range": "Gama alta",
+    "image": "img/084.webp"
+  },
+  {
+    "id": "085",
+    "name": "INVENCIBLE (Part II)",
+    "inspiration": "Inspirado en Invictus Victory de Paco Rabbane",
+    "details": [
+      "Familia olfativa: Ámbar para Hombres.Notas de Salida: pimienta rosa y limón.Notas de Corazón: incienso de olíbano y lavanda.Notas de Fondo: vainilla, haba tonka y ámbar."
+    ],
+    "range": "Gama alta",
+    "image": "img/085.webp"
+  },
+  {
+    "id": "086",
+    "name": "INVENCIBLE (Part III)",
+    "inspiration": "Inspirado en Invictus Victory Elixir de Paco Rabbane",
+    "details": [
+      "Familia olfativa: Ámbar Amaderada.Notas de Salida: pimienta negra, lavanda y cardamomo.Notas de Corazón: incienso y pachulí.Notas de Fondo: vaina de vainilla y haba tonka."
+    ],
+    "range": "Gama alta",
+    "image": "img/086.webp"
+  },
+  {
+    "id": "087",
+    "name": "INVENCIBLE (Part IV)",
+    "inspiration": "Inspirado en Invictus Victory Absolut de Paco Rabbane",
+    "details": [
+      "Familia olfativa: Amaderada para Hombres.Notas de Salida: pimienta negra.Notas de Corazón: ámbar, ámbar gris y notas amaderadas.Notas de Fondo: incienso, sándalo y pachulí."
+    ],
+    "range": "Gama alta",
+    "image": "img/087.webp"
+  },
+  {
+    "id": "088",
+    "name": "VENEZIA (Part IV)",
+    "inspiration": "Inspirado en Vendetta Uomo de Valentino",
+    "details": [
+      "Familia olfativa: Amaderada Especiada para Hombres.Notas de Salida: jengibre.Notas de Corazón: canela y licor.Notas de Fondo: pachulí."
+    ],
+    "range": "Gama alta",
+    "image": "img/088.webp"
+  },
+  {
+    "id": "089",
+    "name": "HERCULES (Part I)",
+    "inspiration": "Inspirado en Terre d’Hermes de Hermes",
+    "details": [
+      "Familia olfativa: Amaderada ChipreNotas de Salida: naranja y toronja.Notas de Corazón: Sílex.Notas de Fondo: notas amaderadas, musgo de roble y benjuí."
+    ],
+    "range": "Gama alta",
+    "image": "img/089.webp"
+  },
+  {
+    "id": "090",
+    "name": "HERCULES (Part II)",
+    "inspiration": "Inspirado en Terre Intense de Hermes",
+    "details": [
+      "Familia olfativa: Amaderada para Hombres.Notas de Salida: bergamota y pimienta negra.Notas de Corazón: café y regaliz.Notas de Fondo: notas amaderadas, lava y piedra."
+    ],
+    "range": "Gama alta",
+    "image": "img/090.webp"
+  },
+  {
+    "id": "091",
+    "name": "ARMAGEDON (Part IV)",
+    "inspiration": "Inspirado en Armani Code Profume de Giorgio Armani",
+    "details": [
+      "Familia olfativa: Ámbar Especiada para Hombres.Notas de Salida: cardamomo, manzana verde y mandarina verde.Notas de Corazón: nuez moscada, lavanda y flor de azahar del naranjo.Notas de Fondo: haba tonka, ámbar y cuero."
+    ],
+    "range": "Gama alta",
+    "image": "img/091.webp"
+  },
+  {
+    "id": "092",
+    "name": "ARMAGEDON (Part V)",
+    "inspiration": "Inspirado en Armani Code Absolut de Armani",
+    "details": [
+      "Familia olfativa: Ámbar Especiada para Hombres.Notas de Salida: mandarina verde y manzana.Notas de Corazón: nuez moscada, flor de azahar del naranjo y semillas de zanahoria.Notas de Fondo: vainilla, haba tonka, gamuza y notas amaderadas."
+    ],
+    "range": "Gama alta",
+    "image": "img/092.webp"
+  },
+  {
+    "id": "093",
+    "name": "ARMAGEDON (Part VI)",
+    "inspiration": "Inspirado en Armani Code Elixir de Armani",
+    "details": [
+      "Familia olfativa: Oriental Fougere para Hombres.Notas de Salida: mandarina verde.Notas de Corazón: cuero y licor.Notas de Fondo: haba tonka."
+    ],
+    "range": "Gama alta",
+    "image": "img/093.webp"
+  },
+  {
+    "id": "094",
+    "name": "ARMAGEDON (Part X)",
+    "inspiration": "Inspirado en I Will de Giorgio Armani",
+    "details": [
+      "Familia olfativa: Oriental AmaderadaNotas de Salida: cardamomo y bergamota.Notas de Corazón: lavanda, hojas de violeta y salvia.Notas de Fondo: vainilla, cuero, notas amaderadas y pachulí."
+    ],
+    "range": "Gama alta",
+    "image": "img/094.webp"
+  },
+  {
+    "id": "095",
+    "name": "LAWRENCE OF ARABIA (Part III)",
+    "inspiration": "Inspirado en 2015.MYSLF de Yves Saint Laurent",
+    "details": [
+      "Familia olfativa: Aromática.Notas de Salida: bergamota de Calabria y bergamota.Notas de Corazón: flor del naranjo tunesino.Notas de Fondo: ambrofix y pachulí."
+    ],
+    "range": "Gama alta",
+    "image": "img/095.webp"
+  },
+  {
+    "id": "096",
+    "name": "EL JEFE (Part V)",
+    "inspiration": "Inspirado en Hugo Boss Scent Parfum",
+    "details": [
+      "Familia olfativa: Cuero para Hombres.Notas de Salida: maninka y jengibre.Notas de Corazón: iris.Notas de Fondo: notas amaderadas y cuero."
+    ],
+    "range": "Gama alta",
+    "image": "img/096.webp"
+  },
+  {
+    "id": "097",
+    "name": "DORIAN GRAY (Part V)",
+    "inspiration": "Inspirado en Sauvage Elixir de Dior",
+    "details": [
+      "Familia olfativa: Aromática.Notas de Salida: canela, nuez moscada, cardamomo y toronja.Notas de Corazón: lavanda.Notas de Fondo: regaliz, sándalo, ámbar, pachulí y vetiver de Haití."
+    ],
+    "range": "Gama premium",
+    "image": "img/097.webp"
+  },
+  {
+    "id": "098",
+    "name": "CHACAL (Part V)",
+    "inspiration": "Inspirado en Bleu de Chanel L’Esclusif de Chanel",
+    "details": [
+      "Familia olfativa: Amaderada Aromática para Hombres."
+    ],
+    "range": "Gama premium",
+    "image": "img/098.webp"
+  },
+  {
+    "id": "099",
+    "name": "CARRIE (Part III)",
+    "inspiration": "Inspirado en Cedar Chic de Carolina Herrera",
+    "details": [
+      "Familia olfativa: Almizcle Floral Amaderado para Hombres y Mujeres.Notas de Salida: aldehídos y bergamota.Notas de Corazón: flor de azahar del naranjo.Notas de Fondo: almizcle blanco y cedro."
+    ],
+    "range": "Gama premium",
+    "image": "img/099.webp"
+  }
+]

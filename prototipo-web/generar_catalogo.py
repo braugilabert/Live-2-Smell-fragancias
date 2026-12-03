@@ -5,7 +5,7 @@ from PIL import Image
 import io,json,re
 
 root=Path(__file__).resolve().parent
-project=root.parent
+project=root.parent/'hombres'
 dist=root/'dist'; assets=dist/'img'; assets.mkdir(parents=True,exist_ok=True)
 ns={'p':'http://schemas.openxmlformats.org/presentationml/2006/main','a':'http://schemas.openxmlformats.org/drawingml/2006/main'}
 source=project/'Live_2_Smell_Plantilla_37_Paginas_Editable.pptx.pptx'

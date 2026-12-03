@@ -6,5 +6,5 @@
 *.css text eol=lf
 *.html text eol=lf
 *.ps1 text eol=lf
-.gitattributes text eol=lf
 *.pptx filter=lfs diff=lfs merge=lfs -text
+Live-2-Smell-respaldos-git/** -text
