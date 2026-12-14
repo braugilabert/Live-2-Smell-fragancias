@@ -15,12 +15,12 @@ function render() {
   if(sort.value === 'nombre') items.sort((a,b) => a.name.localeCompare(b.name,'es'));
   counter.textContent = `${items.length} ${items.length === 1 ? 'fragancia' : 'fragancias'}`;
   empty.hidden = items.length !== 0;
-  grid.innerHTML = items.map(p => `<article class="product"><button class="product-image" type="button" data-id="${p.key}" aria-label="Ver ficha de ${escapeHTML(p.name)}"><img src="${p.image}" alt="Fragancia ${escapeHTML(p.name)}" loading="lazy"><span class="badge">${escapeHTML(p.section)} · ${escapeHTML(p.range)}</span></button><div class="product-info"><span class="product-id">${escapeHTML(p.section)} · Nº ${p.id}</span><h3>${escapeHTML(p.name)}</h3><p>${escapeHTML(p.inspiration)}</p><button class="detail-button" data-id="${p.key}" type="button">Ver fragancia</button></div></article>`).join('');
+  grid.innerHTML = items.map(p => `<article class="product"><button class="product-image" type="button" data-id="${p.key}" aria-label="Ver ficha de ${escapeHTML(p.name)}"><img src="${p.image}" alt="Fragancia ${escapeHTML(p.name)}" loading="lazy"><span class="badge">${escapeHTML(p.section)} · ${escapeHTML(p.range)}</span></button><div class="product-info"><span class="product-id">${escapeHTML(p.section)} · Nº ${Number(p.id)}</span><h3>${escapeHTML(p.name)}</h3><p>${escapeHTML(p.inspiration)}</p><button class="detail-button" data-id="${p.key}" type="button">Ver fragancia</button></div></article>`).join('');
 }
 function openProduct(id){
   const p=products.find(item => item.key === id); if(!p)return;
   document.querySelector('#dialog-title').textContent=p.name;
-  document.querySelector('#dialog-range').textContent=`${p.section} · ${p.range} · Nº ${p.id}`;
+  document.querySelector('#dialog-range').textContent=`${p.section} · ${p.range} · Nº ${Number(p.id)}`;
   document.querySelector('#dialog-inspiration').textContent=p.inspiration;
   const image=document.querySelector('#dialog-image');image.src=p.image;image.alt=`Fragancia ${p.name}`;
   const details=document.querySelector('#dialog-details'); details.replaceChildren();
@@ -36,14 +36,14 @@ dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});
 const compareOne=document.querySelector('#compare-one');
 const compareTwo=document.querySelector('#compare-two');
 const compareResults=document.querySelector('#compare-results');
-const compareOptions=products.map(p=>`<option value="${escapeHTML(p.key)}">${escapeHTML(p.section)} · ${escapeHTML(p.name)} (Nº ${escapeHTML(p.id)})</option>`).join('');
+const compareOptions=products.map(p=>`<option value="${escapeHTML(p.key)}">${escapeHTML(p.section)} · ${escapeHTML(p.name)} (Nº ${escapeHTML(String(Number(p.id)))})</option>`).join('');
 [compareOne,compareTwo].forEach(select=>{select.innerHTML='<option value="">Elige una fragancia</option>'+compareOptions;select.addEventListener('change',renderComparison);});
 function renderComparison(){
   compareResults.innerHTML=[compareOne,compareTwo].map(select=>{
     const p=products.find(item=>item.key===select.value);
     if(!p)return '<div class="compare-placeholder">Selecciona una fragancia para ver su ficha.</div>';
     const notes=p.details.length?p.details.map(text=>`<p>${escapeHTML(text)}</p>`).join(''):'<p>Información olfativa pendiente de completar.</p>';
-    return `<article class="compare-card"><img src="${escapeHTML(p.image)}" alt="Fragancia ${escapeHTML(p.name)}"><p class="compare-label">${escapeHTML(p.section)} · ${escapeHTML(p.range)} · Nº ${escapeHTML(p.id)}</p><h3>${escapeHTML(p.name)}</h3><p>${escapeHTML(p.inspiration)}</p>${notes}</article>`;
+    return `<article class="compare-card"><img src="${escapeHTML(p.image)}" alt="Fragancia ${escapeHTML(p.name)}"><p class="compare-label">${escapeHTML(p.section)} · ${escapeHTML(p.range)} · Nº ${escapeHTML(String(Number(p.id)))}</p><h3>${escapeHTML(p.name)}</h3><p>${escapeHTML(p.inspiration)}</p>${notes}</article>`;
   }).join('');
 }
 renderComparison();
