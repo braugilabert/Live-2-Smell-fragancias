@@ -1,114 +1,236 @@
+"""Actualiza ambas copias de la web a partir del PowerPoint final.
+
+Necesita Pillow. Conserva los identificadores y las rutas de imágenes de la web,
+pero obtiene los textos y las fotografías del catálogo completo y más reciente.
+"""
+
+from collections import Counter
+from io import BytesIO
 from pathlib import Path
-from zipfile import ZipFile
 from xml.etree import ElementTree as ET
-from PIL import Image
-import json, re
+from zipfile import ZipFile
+import json
+import os
+import posixpath
+import re
 
-root = Path(__file__).resolve().parent
-project = root.parent
-dist = root / 'dist'
-assets = dist / 'img'
-products = json.loads((root / 'catalogo-hombres.json').read_text(encoding='utf-8'))
-for p in products:
-    p['section'] = 'Hombre'
-    p['key'] = 'h-' + p['id']
+from PIL import Image, ImageChops, ImageOps, ImageStat
 
-photos = {}
-for path in (project / 'mujeres' / 'nuevas colonias').glob('*.png'):
-    m = re.match(r'^(\d+) ', path.name)
-    if m:
-        number = int(m.group(1))
-        if number in photos: raise ValueError(f'Imagen duplicada: {number}')
-        photos[number] = path
-ns = {'p':'http://schemas.openxmlformats.org/presentationml/2006/main', 'a':'http://schemas.openxmlformats.org/drawingml/2006/main'}
-with ZipFile(project / 'mujeres' / 'Live2Smell_Catalogo_Completado.pptx') as presentation:
-    for slide in range(13, 33):
-        xml = ET.fromstring(presentation.read(f'ppt/slides/slide{slide}.xml'))
-        cards = {}
-        for shape in xml.findall('.//p:sp', ns):
-            off = shape.find('./p:spPr/a:xfrm/a:off', ns)
-            if off is None: continue
-            text = ''.join(v.text or '' for v in shape.findall('.//a:t', ns)).strip()
-            if not text: continue
-            x, y = int(off.get('x')), int(off.get('y'))
-            if y < 700000: continue
-            col = 1 if x > 6000000 else 0
+
+PROJECT = Path(__file__).resolve().parent.parent
+PRESENTATION = PROJECT / 'nichos' / 'Live2Smell_Catalogo_Nichos_Completado.pptx'
+DESTINATIONS = (PROJECT / 'prototipo-web' / 'dist', PROJECT / 'sitio-publicacion' / 'dist')
+NS = {
+    'p': 'http://schemas.openxmlformats.org/presentationml/2006/main',
+    'a': 'http://schemas.openxmlformats.org/drawingml/2006/main',
+    'r': 'http://schemas.openxmlformats.org/officeDocument/2006/relationships',
+}
+ROW_TOP = 742826
+ROW_HEIGHT = 2670048
+DETAIL_LABEL = re.compile(r'(?=Notas?\s+de\s+(?:Salida|Coraz[oó]n|Fondo)\s*:)', re.I)
+
+
+def shape_text(shape):
+    return ''.join(t.text or '' for t in shape.findall('.//a:t', NS)).strip()
+
+
+def slide_parts(archive):
+    presentation = ET.fromstring(archive.read('ppt/presentation.xml'))
+    relations = ET.fromstring(archive.read('ppt/_rels/presentation.xml.rels'))
+    targets = {r.get('Id'): r.get('Target') for r in relations}
+    for slide in presentation.findall('.//p:sldId', NS):
+        target = targets[slide.get(f"{{{NS['r']}}}id")]
+        yield target.lstrip('/') if target.startswith('/') else posixpath.normpath('ppt/' + target)
+
+
+def slide_relations(archive, slide_path):
+    folder, filename = posixpath.split(slide_path)
+    rel_path = posixpath.join(folder, '_rels', filename + '.rels')
+    relations = ET.fromstring(archive.read(rel_path))
+    return {r.get('Id'): posixpath.normpath(posixpath.join(folder, r.get('Target')))
+            for r in relations if r.get('Target')}
+
+
+def split_details(shapes):
+    text = ' '.join(shape_text(s) for s in shapes if shape_text(s))
+    # El carácter aislado delante de esta etiqueta es un artefacto del documento.
+    text = re.sub(r'\\(?=Notas?\s+de\s+)', '', text, flags=re.I)
+    return [re.sub(r'\s+', ' ', part).strip() for part in DETAIL_LABEL.split(text)
+            if part.strip()]
+
+
+def extract_catalog(archive):
+    products, images = [], {}
+    section = 'Hombre'
+    last_number = None
+    current_range = None
+
+    for page, slide_path in enumerate(slide_parts(archive), 1):
+        xml = ET.fromstring(archive.read(slide_path))
+        relations = slide_relations(archive, slide_path)
+        headers = [re.sub(r'\s+', ' ', shape_text(s)).upper()
+                   for s in xml.findall('.//p:sp', NS)]
+        if 'NICHOS' in headers:
+            section = 'Nicho'
+            current_range = 'Colección nicho'
+        else:
+            for heading, label in (('GAMA MEDIA', 'Gama media'),
+                                   ('GAMA ALTA', 'Gama alta'),
+                                   ('GAMA PREMIUM', 'Gama premium')):
+                if heading in headers:
+                    current_range = label
+                    break
+
+        cards, photo_groups = {}, []
+        for shape in xml.findall('.//p:spTree/*', NS):
+            is_group = shape.tag.endswith('}grpSp')
+            prefix = './p:grpSpPr/a:xfrm/' if is_group else './p:spPr/a:xfrm/'
+            offset, size = shape.find(prefix + 'a:off', NS), shape.find(prefix + 'a:ext', NS)
+            if offset is None or size is None:
+                continue
+            x, y = int(offset.get('x')), int(offset.get('y'))
+            width, height = int(size.get('cx')), int(size.get('cy'))
+            if is_group:
+                if 1700000 < width < 2600000 and height > 2000000:
+                    targets = [relations.get(blip.get(f"{{{NS['r']}}}embed"), '')
+                               for blip in shape.findall('.//a:blip', NS)]
+                    targets = [t for t in targets if t.lower().endswith(('.png', '.jpg', '.jpeg'))]
+                    if targets:
+                        photo_groups.append((x, y, targets))
+                continue
+
+            text = shape_text(shape)
+            if not text or y < 700000:
+                continue
             if text.isdigit() and (x < 1000000 or 6000000 < x < 7000000):
-                row = round((y - 859536) / 2670000)
-                if 0 <= row <= 3: cards.setdefault((row,col), {})['id'] = int(text)
-            elif x > 1800000:
-                if text.startswith('Inspirado en') or text.startswith('Perfume Exclusivo'):
-                    row = round((y - 1360000) / 2670000); key = 'inspiration'
-                elif 'Familia olfativa:' in text or text.startswith('Notas olfativas pendientes'):
-                    row = round((y - 1960000) / 2670000); key = 'details'
-                else:
-                    row = round((y - 930000) / 2670000); key = 'name'
-                    if abs(y - (930000 + row * 2670000)) > 240000: continue
-                if 0 <= row <= 3: cards.setdefault((row,col), {})[key] = text
-        for position, card in sorted(cards.items()):
-            if 'id' not in card: continue
-            number = card['id']
-            if not all(k in card for k in ('name','inspiration','details')) or number not in photos:
-                raise ValueError(f'Ficha incompleta: página {slide}, posición {position}: {card}')
-            img = Image.open(photos[number]); img.thumbnail((540,810))
-            img.convert('RGB').save(assets / f'mujer-{number:03}.webp', 'WEBP', quality=80, method=5)
-            details = re.split(r'(?=Notas de (?:Salida|Corazón|Fondo):)', card['details'])
-            products.append({'id':f'{number:03}', 'key':f'm-{number:03}', 'section':'Mujer',
-                'name':card['name'], 'inspiration':card['inspiration'], 'details':[s.strip() for s in details if s.strip()],
-                'range':'Gama media' if slide <= 20 else 'Gama alta' if slide <= 31 else 'Gama premium',
-                'image':f'img/mujer-{number:03}.webp'})
-women = [p for p in products if p['section'] == 'Mujer']
-if {int(p['id']) for p in women} != set(range(1,157)): raise ValueError('Faltan números del catálogo de mujer')
-niche_photos = {}
-for path in (project / 'nichos' / 'nuevas colonias').glob('*.png'):
-    m = re.match(r'^(\d+) ', path.name)
-    if m:
-        number = int(m.group(1))
-        if number in niche_photos: raise ValueError(f'Imagen de nicho duplicada: {number}')
-        niche_photos[number] = path
-with ZipFile(project / 'nichos' / 'Live2Smell_Catalogo_Nichos_Completado.pptx') as presentation:
-    for slide in range(33, 41):
-        xml = ET.fromstring(presentation.read(f'ppt/slides/slide{slide}.xml'))
-        cards = {}
-        for shape in xml.findall('.//p:sp', ns):
-            off = shape.find('./p:spPr/a:xfrm/a:off', ns)
-            if off is None: continue
-            text = ''.join(v.text or '' for v in shape.findall('.//a:t', ns)).strip()
-            if not text: continue
-            x, y = int(off.get('x')), int(off.get('y'))
-            if y < 700000: continue
-            col = 1 if x > 6000000 else 0
-            if text.isdigit() and (x < 1000000 or 6000000 < x < 7000000):
-                row = round((y - 859536) / 2670000)
-                if 0 <= row <= 3: cards.setdefault((row,col), {})['id'] = int(text)
-            elif x > 1800000:
-                if text.startswith('Inspirado en'):
-                    row = round((y - 1360000) / 2670000); key = 'inspiration'
-                elif 'Familia olfativa:' in text or 'Notas de Salida:' in text:
-                    row = round((y - 1960000) / 2670000); key = 'details'
-                else:
-                    row = round((y - 930000) / 2670000); key = 'name'
-                    if abs(y - (930000 + row * 2670000)) > 240000: continue
+                row, col = round((y - 859536) / ROW_HEIGHT), int(x >= 6000000)
                 if 0 <= row <= 3:
-                    card = cards.setdefault((row,col), {})
-                    if key == 'details': card.setdefault('detail_parts', []).append((y, text)); card['details'] = True
-                    else: card[key] = text
-        for position, card in sorted(cards.items()):
-            if 'id' not in card: continue
+                    cards.setdefault((row, col), {})['id'] = int(text)
+            elif x > 1800000:
+                row, col = (y - ROW_TOP) // ROW_HEIGHT, int(x >= 6000000)
+                if 0 <= row <= 3:
+                    cards.setdefault((row, col), {}).setdefault('text', []).append((y, x, shape))
+
+        cards = [(position, card) for position, card in sorted(cards.items()) if 'id' in card]
+        if not cards:
+            continue
+        # Las páginas finales son plantillas vacías, no fichas para la web.
+        real_cards = []
+        for position, card in cards:
+            text = sorted(card.get('text', []), key=lambda item: (item[0], item[1]))
+            if text and shape_text(text[0][2]).upper().startswith('NOMBRE L2S'):
+                continue
+            real_cards.append((position, card, text))
+        if not real_cards:
+            continue
+
+        first_number = real_cards[0][1]['id']
+        if section == 'Hombre' and first_number == 1 and last_number is not None and last_number >= 90:
+            section = 'Mujer'
+        for (row, col), card, text in real_cards:
+            if len(text) < 3 or not current_range:
+                raise ValueError(f'Ficha incompleta en página {page}, posición {(row, col)}')
             number = card['id']
-            if number > 57: continue
-            if not all(k in card for k in ('name','inspiration','details')) or number not in niche_photos:
-                raise ValueError(f'Ficha de nicho incompleta: página {slide}, posición {position}: {card}')
-            img = Image.open(niche_photos[number]); img.thumbnail((540,810))
-            img.convert('RGB').save(assets / f'nicho-{number:03}.webp', 'WEBP', quality=80, method=5)
-            details_text = ' '.join(text for _, text in sorted(card['detail_parts']))
-            if 'Familia olfativa:' not in details_text:
-                details_text = 'Familia olfativa: No especificada en el PDF. ' + details_text
-            details = re.split(r'(?=Notas de (?:Salida|Corazón|Fondo):)', details_text)
-            products.append({'id':f'{number:03}', 'key':f'n-{number:03}', 'section':'Nicho',
-                'name':card['name'], 'inspiration':card['inspiration'], 'details':[s.strip() for s in details if s.strip()],
-                'range':'Colección nicho', 'image':f'img/nicho-{number:03}.webp'})
-niche = [p for p in products if p['section'] == 'Nicho']
-if {int(p['id']) for p in niche} != set(range(1,58)): raise ValueError('Faltan números del catálogo de nicho')
-(dist / 'catalogo.js').write_text('window.CATALOGO = ' + json.dumps(products, ensure_ascii=False) + ';', encoding='utf-8')
-print(f'Catálogo: {len(products)-len(women)-len(niche)} de hombre, {len(women)} de mujer y {len(niche)} de nicho')
+            matches = [g for g in photo_groups if int(g[0] >= 6000000) == col
+                       and abs(g[1] - (750000 + row * ROW_HEIGHT)) < 400000]
+            if len(matches) != 1 or len(matches[0][2]) != 1:
+                raise ValueError(f'Imagen ambigua o ausente en página {page}, número {number}')
+            prefix = {'Hombre': 'h', 'Mujer': 'm', 'Nicho': 'n'}[section]
+            key = f'{prefix}-{number:03}'
+            if key in images:
+                raise ValueError(f'Número duplicado en {section}: {number}')
+            filename = (f'{number:03}.webp' if section == 'Hombre'
+                        else f'{"mujer" if section == "Mujer" else "nicho"}-{number:03}.webp')
+            images[key] = matches[0][2][0]
+            products.append({
+                'id': f'{number:03}', 'key': key, 'section': section,
+                'name': shape_text(text[0][2]), 'inspiration': shape_text(text[1][2]),
+                'details': split_details([item[2] for item in text[2:]]),
+                'range': current_range, 'image': f'img/{filename}',
+            })
+            if not products[-1]['details']:
+                raise ValueError(f'Notas ausentes en {key}, página {page}')
+            last_number = number
+    return products, images
+
+
+def replace_if_different(path, content):
+    if path.exists() and path.read_bytes() == content:
+        return False
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temporary = path.with_name(path.name + '.actualizando')
+    temporary.write_bytes(content)
+    os.replace(temporary, path)
+    return True
+
+
+def same_picture_at_better_resolution(existing, rendered):
+    """Reutiliza una foto web nítida solo si coincide con la versión del PPT.
+
+    La comparación incluye la esquina del frasco de referencia para conservar
+    sus cambios de difuminado aunque afecten a una zona pequeña de la imagen.
+    """
+    if not existing.exists():
+        return False
+    try:
+        with Image.open(existing) as old_image:
+            old = ImageOps.exif_transpose(old_image).convert('RGB')
+        with Image.open(BytesIO(rendered)) as new_image:
+            new = new_image.convert('RGB')
+        if old.width < new.width or old.height < new.height:
+            return False
+        if abs(old.width / old.height - new.width / new.height) > 0.003:
+            return False
+        old = old.resize(new.size, Image.Resampling.LANCZOS)
+        width, height = new.size
+
+        def rms(box):
+            delta = ImageChops.difference(old.crop(box), new.crop(box))
+            return sum(ImageStat.Stat(delta).rms) / 3
+
+        return (rms((0, 0, width, height)) < 4.2
+                and rms((width // 2, 0, width, height // 3)) < 3.75
+                and rms((3 * width // 4, 0, width, height // 4)) < 4.25)
+    except (OSError, ValueError):
+        return False
+
+
+def main():
+    for destination in DESTINATIONS:
+        if not (destination / 'index.html').is_file():
+            raise FileNotFoundError(f'No se encuentra la web: {destination}')
+    changed = Counter()
+    with ZipFile(PRESENTATION) as archive:
+        products, images = extract_catalog(archive)
+        counts = Counter(p['section'] for p in products)
+        if counts != {'Hombre': 94, 'Mujer': 156, 'Nicho': 57}:
+            raise ValueError(f'El contenido del catálogo ha cambiado; revisar: {dict(counts)}')
+        for index, product in enumerate(products, 1):
+            source = archive.read(images[product['key']])
+            with Image.open(BytesIO(source)) as source_image:
+                image = ImageOps.exif_transpose(source_image).convert('RGB')
+                image.thumbnail((540, 810), Image.Resampling.LANCZOS)
+                buffer = BytesIO()
+                image.save(buffer, 'WEBP', quality=80, method=5)
+            content = buffer.getvalue()
+            # Algunos PPT comprimen las fotos. Si la web ya tiene la misma foto
+            # en más resolución, mantenerla evita perder detalle al regenerar.
+            for destination in DESTINATIONS:
+                previous = destination / product['image']
+                if same_picture_at_better_resolution(previous, content):
+                    content = previous.read_bytes()
+                    break
+            for destination in DESTINATIONS:
+                if replace_if_different(destination / product['image'], content):
+                    changed['imagenes'] += 1
+            if index % 50 == 0:
+                print(f'Imágenes revisadas: {index}/{len(products)}', flush=True)
+    catalog = ('window.CATALOGO = ' + json.dumps(products, ensure_ascii=False) + ';').encode('utf-8')
+    for destination in DESTINATIONS:
+        replace_if_different(destination / 'catalogo.js', catalog)
+    print(f"Catálogo actualizado: {counts['Hombre']} hombre, {counts['Mujer']} mujer, "
+          f"{counts['Nicho']} nicho; {changed['imagenes']} imágenes actualizadas entre las dos copias.")
+
+
+if __name__ == '__main__':
+    main()

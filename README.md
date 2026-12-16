@@ -6,12 +6,12 @@ Proyecto realizado para **Live 2 Smell**, la marca de un cliente. Incluye la ada
 
 - `hombres/`: catálogo de hombre, imágenes finales y material de trabajo. El PowerPoint actualizado es `Live_2_Smell_difuminado_actualizado.pptx`.
 - `mujeres/`: catálogo conjunto de hombre y mujer `Live2Smell_Catalogo_Completado.pptx`, imágenes en `nuevas colonias/` y el PDF de referencia `1. MUJER 2026.pdf`.
-- `nichos/`: catálogo completado `Live2Smell_Catalogo_Nichos_Completado.pptx`, imágenes finales, PDF de referencia y `pendientes_nichos.txt`, con las variantes y datos que requieren revisión.
+- `nichos/`: catálogo completo editable `Live2Smell_Catalogo_Nichos_Completado.pptx`, PDF final `Live2Smell_Catalogo_Completo.pdf`, imágenes, PDF de referencia y `pendientes_nichos.txt`, con las variantes y datos que requieren revisión.
 - `prototipo-web/`: prototipo navegable y archivos para preparar el catálogo de la web.
 - `sitio-publicacion/`: copia de la web preparada para publicación.
 - `Live-2-Smell-respaldos-git/`: respaldos de trabajo del repositorio.
 
-Las imágenes de mujer están numeradas del 01 al 156. INTOCABLE (155) es una fragancia exclusiva; sus notas olfativas están pendientes de confirmar. Las imágenes representan los perfumes de inspiración y sus colores y formas pueden ser aproximados.
+Las imágenes de mujer están numeradas del 01 al 156. INTOCABLE (155) es una fragancia exclusiva y su ficha reproduce las notas del catálogo final. Las imágenes representan los perfumes de inspiración y sus colores y formas pueden ser aproximados.
 
 ## Prototipo web
 
@@ -30,12 +30,12 @@ Es una demostración: no incluye carrito, pagos, pedidos ni disponibilidad confi
 
 ## Actualizar el catálogo web
 
-El script `prototipo-web/generar_catalogo_completo.py` utiliza `catalogo-hombres.json` para los datos de hombre y extrae las fichas de mujer y nicho de sus PowerPoints terminados. Prepara las imágenes web a partir de las carpetas `mujeres/nuevas colonias/` y `nichos/nuevas colonias/`. Necesita Python y Pillow:
+El script `prototipo-web/generar_catalogo_completo.py` extrae las fichas y sus imágenes del PowerPoint completo de `nichos/`, siguiendo el orden del catálogo final. Actualiza tanto el prototipo como la copia preparada para publicación. Necesita Python y Pillow:
 
 ```bash
 python prototipo-web/generar_catalogo_completo.py
 ```
 
-La web final se encuentra en `prototipo-web/dist/`. La copia `sitio-publicacion/dist/` debe actualizarse cuando se preparen cambios para publicación. Subir los archivos a GitHub no publica automáticamente la página como sitio web. Los demás scripts conservados son herramientas de elaboración y algunas versiones antiguas dependen de archivos intermedios que ya no están.
+La web final se encuentra en `prototipo-web/dist/`; `sitio-publicacion/dist/` contiene la copia preparada para publicación. Subir los archivos a GitHub no publica automáticamente la página como sitio web. Los demás scripts conservados son herramientas de elaboración y algunas versiones antiguas dependen de archivos intermedios que ya no están.
 
 Los PowerPoints grandes se gestionan con **Git LFS**. Para obtenerlos al clonar el repositorio es necesario tener Git LFS instalado y ejecutar `git lfs pull` si no se descargan automáticamente.
